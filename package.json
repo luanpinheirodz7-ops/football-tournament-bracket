@@ -1,0 +1,11 @@
+{
+  "name": "football-tournament-bracket",
+  "version": "1.0.0",
+  "description": "Seeded single-elimination football tournament bracket generator / Gerador de chaveamento de torneio de futebol",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
